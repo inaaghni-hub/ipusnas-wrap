@@ -51,10 +51,10 @@ output{position:absolute;top:17%;left:10%;width:80%;background:var(--ink);color:
 @media(min-aspect-ratio:4/5) and (min-width:720px){.stage{width:52.75dvh}#card{border-radius:4cqw;box-shadow:0 24px 76px #09031a66}}
 @media(prefers-reduced-motion:reduce){button{transition:none}button:enabled:active{scale:1}}
 
-#verify{position:absolute;top:42%;width:82%;left:9%;text-align:center;color:var(--ink)}
-#verify h2{font:800 7.2cqw Fraunces,serif;line-height:1.15;margin:2cqw 0}
+#verify{position:absolute;top:49%;width:82%;left:9%;text-align:center;color:var(--ink)}
+#verify h2{font:800 6.4cqw Fraunces,serif;line-height:1.15;margin:1.6cqw 0}
 #verifyStep{font-size:4.2cqw;font-weight:700;letter-spacing:.18em;text-transform:uppercase;margin:0}
-#verifyForm input,#verifyForm button,#verifyChoices button{width:100%;min-height:12cqw;border-radius:99px;border:.54cqw solid var(--ink);padding:0 5cqw;font-size:5.2cqw;margin-top:2.4cqw;background:var(--cream)}
+#verifyForm input,#verifyForm button,#verifyChoices button{width:100%;min-height:10.5cqw;border-radius:99px;border:.54cqw solid var(--ink);padding:0 5cqw;font-size:5.2cqw;margin-top:1.8cqw;background:var(--cream)}
 #verifyForm button{background:var(--ink);color:var(--cream);font-weight:650}
-#verifyChoices button{font-weight:560;line-height:1.25;padding:2.5cqw 5cqw}
+#verifyChoices button{font-weight:560;line-height:1.25;padding:2cqw 5cqw}
 #gateMsg,#verifyMsg{background:var(--ink);color:var(--cream);border-radius:14px;padding:12px;font-size:4.6cqw;line-height:1.35}
